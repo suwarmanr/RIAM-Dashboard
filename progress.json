@@ -1,127 +1,127 @@
-﻿{
-    "project":  "RIAM",
-    "full_name":  "Regional Isotope-enabled Atmospheric Model",
-    "tracking_version":  "0.1",
-    "updated":  "2026-12-09",
-    "work_packages":  [
-                          {
-                              "id":  "WP00",
-                              "name":  "Master Planning \u0026 Coordination",
-                              "weight":  4,
-                              "progress":  null,
-                              "status":  "in_progress"
-                          },
-                          {
-                              "id":  "WP01",
-                              "name":  "Infrastructure Setup",
-                              "weight":  4,
-                              "progress":  null,
-                              "status":  "in_progress"
-                          },
-                          {
-                              "id":  "WP02",
-                              "name":  "Client Development",
-                              "weight":  3,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP03",
-                              "name":  "Mathematical Foundation",
-                              "weight":  8,
-                              "progress":  null,
-                              "status":  "in_progress"
-                          },
-                          {
-                              "id":  "WP04",
-                              "name":  "Numerical Methods",
-                              "weight":  9,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP05",
-                              "name":  "Dynamical Core",
-                              "weight":  11,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP06",
-                              "name":  "Atmospheric Physics",
-                              "weight":  9,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP07",
-                              "name":  "Hydrometeorological Processes",
-                              "weight":  7,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP08",
-                              "name":  "Isotope Physics",
-                              "weight":  10,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP09",
-                              "name":  "Land Surface Processes",
-                              "weight":  5,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP10",
-                              "name":  "Moisture Source Tracking",
-                              "weight":  5,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP11",
-                              "name":  "Multi-GCM Interface",
-                              "weight":  5,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP12",
-                              "name":  "Multi-resolution System",
-                              "weight":  5,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP13",
-                              "name":  "Numerical Verification",
-                              "weight":  6,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP14",
-                              "name":  "IMC-Precip-Iso Validation",
-                              "weight":  4,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP15",
-                              "name":  "Scientific Applications",
-                              "weight":  2,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          },
-                          {
-                              "id":  "WP16",
-                              "name":  "Documentation \u0026 Publications",
-                              "weight":  3,
-                              "progress":  null,
-                              "status":  "not_assessed"
-                          }
-                      ]
+{
+  "project": "RIAM",
+  "full_name": "Regional Isotope-enabled Atmospheric Model",
+  "tracking_version": "0.1",
+  "updated": "2026-12-09",
+  "work_packages": [
+    {
+      "id": "WP00",
+      "name": "Master Planning & Coordination",
+      "weight": 4,
+      "progress": null,
+      "status": "in_progress"
+    },
+    {
+      "id": "WP01",
+      "name": "Infrastructure Setup",
+      "weight": 4,
+      "progress": null,
+      "status": "in_progress"
+    },
+    {
+      "id": "WP02",
+      "name": "Client Development",
+      "weight": 3,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP03",
+      "name": "Mathematical Foundation",
+      "weight": 8,
+      "progress": null,
+      "status": "in_progress"
+    },
+    {
+      "id": "WP04",
+      "name": "Numerical Methods",
+      "weight": 9,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP05",
+      "name": "Dynamical Core",
+      "weight": 11,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP06",
+      "name": "Atmospheric Physics",
+      "weight": 9,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP07",
+      "name": "Hydrometeorological Processes",
+      "weight": 7,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP08",
+      "name": "Isotope Physics",
+      "weight": 10,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP09",
+      "name": "Land Surface Processes",
+      "weight": 5,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP10",
+      "name": "Moisture Source Tracking",
+      "weight": 5,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP11",
+      "name": "Multi-GCM Interface",
+      "weight": 5,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP12",
+      "name": "Multi-resolution System",
+      "weight": 5,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP13",
+      "name": "Numerical Verification",
+      "weight": 6,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP14",
+      "name": "IMC-Precip-Iso Validation",
+      "weight": 4,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP15",
+      "name": "Scientific Applications",
+      "weight": 2,
+      "progress": null,
+      "status": "not_assessed"
+    },
+    {
+      "id": "WP16",
+      "name": "Documentation & Publications",
+      "weight": 3,
+      "progress": null,
+      "status": "not_assessed"
+    }
+  ]
 }
