@@ -2,7 +2,7 @@
   "project": "RIAM",
   "full_name": "Regional Isotope-enabled Atmospheric Model",
   "tracking_version": "0.1",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "work_packages": [
     {
       "id": "WP00",
@@ -29,7 +29,7 @@
       "id": "WP03",
       "name": "Mathematical Foundation",
       "weight": 8,
-      "progress": 16,
+      "progress": 28,
       "status": "in_progress"
     },
     {
