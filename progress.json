@@ -2,13 +2,13 @@
   "project": "RIAM",
   "full_name": "Regional Isotope-enabled Atmospheric Model",
   "tracking_version": "0.1",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "work_packages": [
     {
       "id": "WP00",
       "name": "Master Planning & Coordination",
       "weight": 4,
-      "progress": 65,
+      "progress": 81,
       "status": "in_progress"
     },
     {
